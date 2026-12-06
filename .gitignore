@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+AcneDatasetYOLO/
+runs_jerawat/
+*.pt
+venv/
